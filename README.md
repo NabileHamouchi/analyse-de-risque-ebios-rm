@@ -78,4 +78,4 @@ Précimeca compte 280 salariés sur deux sites. Ses clients sont de grands const
 **Auteur** : Nabile Hamouchi · Cybersécurité GRC · Master 2 Cybersécurité et e-Santé, Université Paris Cité<br>
 Décembre 2026
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nabile%20Hamouchi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamouchi-nabile-935429357/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nabile%20Hamouchi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamouchi-nabile/)
